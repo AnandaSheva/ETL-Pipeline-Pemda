@@ -1,0 +1,47 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv
+
+# Testing
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+
+# Environment variables (SENSITIF)
+.env
+
+# Google Sheets API credentials (SENSITIF)
+google-sheets-api.json
+*.json
+!requirements.json
+
+# Database files (SENSITIF)
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Output files (opsional, hapus jika ingin track di git)
+products.csv
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
